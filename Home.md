@@ -2,6 +2,6 @@
 
 ## Schedule
 
-| Date     |   |
-|----------|---|
-| 14 Jun   |   |
+| Date     | Topic           | Assigned Reading
+|----------|-----------------|------------------------
+| 14 Jun   | Powerdomains    | _Pisa Notes_ pp. 82-88
